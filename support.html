@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — ServerDeck</title>
+<style>
+:root{color-scheme:light dark;--bg:#F5F6F8;--fg:#14171D;--dim:#5B6472;--line:#DDE1E7;--accent:#2F6BEA}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0D11;--fg:#F4F6FA;--dim:#929CAB;--line:#292F39;--accent:#548BFF}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px;font-size:15px}
+a{color:var(--accent)} h1{font-size:30px;line-height:1.2;margin:8px 0 16px} h2{font-size:20px;margin:28px 0 8px}
+.meta,.lang{color:var(--dim);font-size:15px} hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+footer{margin-top:40px;color:var(--dim);font-size:14px} code{font-size:15px}
+</style></head><body><main>
+<nav><a href="index.html">ServerDeck</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<p class="lang"><a href="#en">English</a> · <a href="#tr">Türkçe</a></p>
+<section id="en" lang="en">
+<h1>Support</h1>
+<p>Questions, problems or feedback: <a href="mailto:asilarslan93@gmail.com">asilarslan93@gmail.com</a>. Please include your device model and app version (Settings › About ServerDeck). You can attach the sanitized diagnostics report from the same screen; it contains no hostnames, usernames, paths or credentials.</p>
+<h2>FTPS data connections fail after a successful login</h2>
+<p>Some servers (for example vsftpd with <code>require_ssl_reuse</code>) require TLS session reuse on data connections, which ServerDeck does not support yet. Use SFTP if your host offers it, or ask your host to disable that setting.</p>
+<h2>The server certificate is not trusted</h2>
+<p>Shared hosts often present a certificate for their own domain. Connect using that hostname, or review the certificate details and trust it explicitly. ServerDeck never accepts an invalid certificate silently.</p>
+<h2>The SSH host key changed</h2>
+<p>ServerDeck blocks the connection until you review the new fingerprint. Confirm the change with your host before trusting it.</p>
+<h2>Where is my publish backup?</h2>
+<p>Every publish keeps a local version. Open the file and choose History, or Settings › Version History.</p>
+</section>
+<hr>
+<section id="tr" lang="tr">
+<h1>Destek</h1>
+<p>Soru, sorun veya geri bildirim: <a href="mailto:asilarslan93@gmail.com">asilarslan93@gmail.com</a>. Lütfen cihaz modelini ve uygulama sürümünü (Ayarlar › ServerDeck Hakkında) ekle. Aynı ekrandan temizlenmiş tanılama raporunu da ekleyebilirsin; rapor sunucu adı, kullanıcı adı, yol veya kimlik bilgisi içermez.</p>
+<h2>Giriş başarılı ama FTPS veri bağlantısı başarısız</h2>
+<p>Bazı sunucular (örneğin <code>require_ssl_reuse</code> açık vsftpd) veri bağlantılarında TLS oturumunun yeniden kullanılmasını ister; ServerDeck bunu henüz desteklemiyor. Hostingin sunuyorsa SFTP kullan ya da bu ayarın kapatılmasını iste.</p>
+<h2>Sunucu sertifikası güvenilir değil</h2>
+<p>Paylaşımlı hostingler çoğu zaman kendi alan adları için sertifika sunar. O adresle bağlan ya da sertifika ayrıntılarını inceleyip açıkça güven. ServerDeck geçersiz bir sertifikayı asla sessizce kabul etmez.</p>
+<h2>SSH sunucu anahtarı değişti</h2>
+<p>ServerDeck yeni parmak izini inceleyene kadar bağlantıyı engeller. Güvenmeden önce değişikliği hostinginle doğrula.</p>
+<h2>Yayın yedeğim nerede?</h2>
+<p>Her yayında yerel bir sürüm saklanır. Dosyayı açıp Geçmiş'i seç ya da Ayarlar › Sürüm Geçmişi'ne git.</p>
+</section>
+<footer>© 2026 Asil Arslan</footer>
+</main></body></html>
